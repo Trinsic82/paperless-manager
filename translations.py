@@ -11,7 +11,7 @@ TRANSLATIONS = {
         "nav": {
             "headings": {
                 "basics": "Grunddaten",
-                "doc_types": "Dokumenttypen",
+                "doc_types": "Dokumenttypen Nutzung",
                 "correspondents": "Korrespondenten",
                 "date": "Datum",
             },
