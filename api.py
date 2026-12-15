@@ -4,7 +4,7 @@ import streamlit as st
 def get_headers():
     return {
         "Authorization": f"Token {st.session_state['PAPERLESS_TOKEN']}",
-        "Accept": "application/json; version=2, application/json, */*;q=0.8"
+        "Accept": "application/json; version=9, application/json, */*;q=0.8"
     }
 
 def test_connection():
